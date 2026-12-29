@@ -1,0 +1,96 @@
+/* Витрина: страница одного компонента (components/<id>.html).
+
+   Кошелёк прибивает страницу (html, body без прокрутки, body position:fixed)
+   и на широком экране превращает .phone в рамку телефона. Для показа куска
+   это мешает, поэтому здесь снимаем только оболочку. Сам компонент берёт
+   стили из css/alt-vu-wallet.css без изменений: токены живут на .phone,
+   тёмная тема — класс dark на <html>, ровно как в кошельке. */
+html, body {
+  height: auto !important; min-height: 0 !important;
+  overflow: visible !important; position: static !important;
+}
+html:not(.dark), html:not(.dark) body { background: #f6f7f8 !important; }
+html.dark, html.dark body { background: #121211 !important; }
+body::before { content: none !important; display: none !important; }
+
+.phone.ds-ph {
+  position: relative !important; left: auto !important; top: auto !important;
+  transform: none !important; width: 100% !important; max-width: none !important;
+  height: auto !important; overflow: visible !important; clip-path: none !important;
+  border-radius: 0 !important; margin: 0 !important; box-shadow: none !important;
+  padding: 4px 0 12px;
+}
+.phone.ds-ph::after { content: none !important; display: none !important; }
+
+/* состояние: подпись и сам кусок с полями экрана 16 */
+.ds-st { position: relative; padding: 16px 16px 20px; }
+.ds-st.ds-full { padding: 16px 0 20px; }
+.ds-st.ds-full > .ds-lab { padding: 0 16px; }
+.ds-lab {
+  font-size: 12px; font-weight: 600; line-height: 14px; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--n500); margin: 0 0 12px;
+}
+/* у первого куска в состоянии не должно быть своего верхнего поля —
+   иначе подписи стоят на разной высоте */
+.ds-st > .ds-lab + * { margin-top: 0; }
+
+/* «мини-экран» для того, что прижато к низу или к верху экрана:
+   шторка, тост, нижнее меню. transform делает его опорой и для fixed. */
+.ds-screen {
+  position: relative; overflow: hidden; transform: translateZ(0);
+  background: var(--n50); box-shadow: inset 0 1px 0 var(--n100), inset 0 -1px 0 var(--n100);
+}
+
+/* ряды знаков с подписями */
+.ds-row { display: flex; flex-wrap: wrap; gap: 16px 8px; }
+.ds-cn, .ds-cat {
+  width: 64px; display: flex; flex-direction: column; align-items: center; gap: 6px;
+}
+.ds-cn > span, .ds-cat > span {
+  font-size: 12px; font-weight: 400; line-height: 14px; color: var(--n500); text-align: center;
+}
+
+/* The Typography foundation is a live table, not a third metadata column.
+   All sample font values come directly from tokens/tokens.css. */
+body[data-ds="type"] .phone.ds-ph { padding: 0 0 2px; }
+.ds-type-live-table { padding: 10px 16px 20px; }
+.ds-type-table-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  flex-wrap: wrap; gap: 6px 14px; padding: 0 0 12px;
+  border-bottom: 1px solid var(--n100);
+  color: var(--n500); font-size: 12px; line-height: 16px;
+}
+.ds-type-table-head strong { color: var(--n850); font-size: 14px; font-weight: 600; line-height: 20px; }
+.ds-type-table-count { font-size: 12px; line-height: 16px; }
+.ds-type-style-row {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start; gap: 8px 14px; padding: 18px 0;
+  border-bottom: 1px solid var(--n100);
+}
+.ds-type-style-row:last-child { border-bottom: 0; padding-bottom: 0; }
+.ds-type-style-body { min-width: 0; overflow-wrap: anywhere; }
+.ds-type-style-sample {
+  display: block; min-width: 0; max-width: 100%; white-space: normal;
+  color: var(--n900); overflow-wrap: anywhere;
+}
+.ds-type-style-details { display: flex; flex-wrap: wrap; align-items: baseline;
+  gap: 4px 9px; margin-top: 8px; color: var(--n500); }
+.ds-type-style-token {
+  font-family: var(--ds-font-mono); font-size: 11px; line-height: 16px;
+  color: var(--n500); white-space: normal; overflow-wrap: anywhere;
+}
+.ds-type-style-usage { font-size: 12px; line-height: 16px; color: var(--n500); }
+.ds-type-style-metric {
+  font-family: var(--ds-font-mono); font-size: 11px; font-weight: 400;
+  line-height: 16px; color: var(--n500); white-space: nowrap; text-align: right;
+}
+.ds-type-loading { font-size: 14px; line-height: 20px; color: var(--n500); margin: 12px 0; }
+@media (max-width: 420px) {
+  .ds-type-style-row { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .ds-type-style-metric { text-align: left; }
+}
+
+/* DS-08: specimen-only captions share real font foundations. */
+.phone.ds-ph .ds-cn > span,
+.phone.ds-ph .ds-cat > span { font: var(--ds-type-meta-caption); }
+.phone.ds-ph .tf-screen-note { font: var(--ds-text-caption-relaxed); }

@@ -1,0 +1,5690 @@
+{
+  "run": "2026-11-18T08:00:46.906Z",
+  "cases": [
+    {
+      "label": "home",
+      "name": "home",
+      "flow": "in",
+      "screen": "home",
+      "rail": null,
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "history",
+      "name": "history",
+      "flow": "in",
+      "screen": "history",
+      "rail": null,
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 864,
+          "scrollHeight": 864
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-card",
+      "name": "wallet-card",
+      "flow": "in",
+      "screen": "wallet-card",
+      "rail": null,
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 864,
+          "scrollHeight": 864
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-profile",
+      "name": "wallet-profile",
+      "flow": "in",
+      "screen": "wallet-profile",
+      "rail": null,
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 864,
+          "scrollHeight": 864
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-earn",
+      "name": "wallet-earn",
+      "flow": "in",
+      "screen": "wallet-earn",
+      "rail": null,
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 864,
+          "scrollHeight": 864
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-notes",
+      "name": "wallet-notes",
+      "flow": "in",
+      "screen": "wallet-notes",
+      "rail": null,
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 864,
+          "scrollHeight": 864
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "topup-sheet",
+      "name": "topup-sheet",
+      "flow": "in",
+      "screen": "home",
+      "rail": null,
+      "modal": "in",
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "withdraw-sheet",
+      "name": "withdraw-sheet",
+      "flow": "out",
+      "screen": "home",
+      "rail": null,
+      "modal": "out",
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-sepa",
+      "name": "in-sepa",
+      "flow": "in",
+      "screen": "in-details",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "fld w tf-field tf-fixed-currency tf-deposit-currency",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "box tf-requisites",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-swift",
+      "name": "in-swift",
+      "flow": "in",
+      "screen": "in-details",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "box tf-requisites",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-pending",
+      "name": "in-pending",
+      "flow": "in",
+      "screen": "in-pending",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-success",
+      "name": "in-success",
+      "flow": "in",
+      "screen": "in-success",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "tbl",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-held",
+      "name": "in-held",
+      "flow": "in",
+      "screen": "in-held",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "tbl",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-sepa",
+      "name": "out-sepa",
+      "flow": "out",
+      "screen": "out-config",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "fld g tf-field tf-source",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-amount",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-fixed-currency",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "box tf-quote",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-swift",
+      "name": "out-swift",
+      "flow": "out",
+      "screen": "out-config",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "fld g tf-field tf-source",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-amount",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "box tf-quote",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-recipient",
+      "name": "out-recipient",
+      "flow": "out",
+      "screen": "out-recipient",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger tf-recipient-field",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 390,
+            "width": 374,
+            "scrollWidth": 374,
+            "clientWidth": 374
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 390,
+            "width": 374,
+            "scrollWidth": 374,
+            "clientWidth": 374
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 390,
+            "width": 374,
+            "scrollWidth": 374,
+            "clientWidth": 374
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 390,
+            "width": 374,
+            "scrollWidth": 374,
+            "clientWidth": 374
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-review",
+      "name": "out-review",
+      "flow": "out",
+      "screen": "out-review",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "box tf-review-box tf-quote",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "box tf-quote tf-review-quote",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-progress",
+      "name": "out-progress",
+      "flow": "out",
+      "screen": "out-progress",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 724,
+          "scrollHeight": 724
+        },
+        "footer": {
+          "height": 140,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-success",
+      "name": "out-success",
+      "flow": "out",
+      "screen": "out-success",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 760,
+          "scrollHeight": 760
+        },
+        "footer": {
+          "height": 172,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-failed",
+      "name": "out-failed",
+      "flow": "out",
+      "screen": "out-failed",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 760,
+          "scrollHeight": 760
+        },
+        "footer": {
+          "height": 172,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-held",
+      "name": "out-held",
+      "flow": "out",
+      "screen": "out-held",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-unavailable",
+      "name": "out-unavailable",
+      "flow": "out",
+      "screen": "out-unavailable",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": true,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "tbl",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "home-390",
+      "name": "home",
+      "flow": "in",
+      "screen": "home",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 867
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "history-390",
+      "name": "history",
+      "flow": "in",
+      "screen": "history",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 776,
+          "scrollHeight": 776
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-card-390",
+      "name": "wallet-card",
+      "flow": "in",
+      "screen": "wallet-card",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 776,
+          "scrollHeight": 776
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-profile-390",
+      "name": "wallet-profile",
+      "flow": "in",
+      "screen": "wallet-profile",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 776,
+          "scrollHeight": 776
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-earn-390",
+      "name": "wallet-earn",
+      "flow": "in",
+      "screen": "wallet-earn",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 776,
+          "scrollHeight": 776
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-notes-390",
+      "name": "wallet-notes",
+      "flow": "in",
+      "screen": "wallet-notes",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 776,
+          "scrollHeight": 776
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "topup-sheet-390",
+      "name": "topup-sheet",
+      "flow": "in",
+      "screen": "home",
+      "rail": null,
+      "modal": "in",
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 867
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "withdraw-sheet-390",
+      "name": "withdraw-sheet",
+      "flow": "out",
+      "screen": "home",
+      "rail": null,
+      "modal": "out",
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 867
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-sepa-390",
+      "name": "in-sepa",
+      "flow": "in",
+      "screen": "in-details",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 668,
+          "scrollHeight": 668
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "fields": [
+          {
+            "name": "fld w tf-field tf-fixed-currency tf-deposit-currency",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "box tf-requisites",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-swift-390",
+      "name": "in-swift",
+      "flow": "in",
+      "screen": "in-details",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 668,
+          "scrollHeight": 668
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "fields": [
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "box tf-requisites",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-pending-390",
+      "name": "in-pending",
+      "flow": "in",
+      "screen": "in-pending",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 668,
+          "scrollHeight": 668
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-success-390",
+      "name": "in-success",
+      "flow": "in",
+      "screen": "in-success",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 668,
+          "scrollHeight": 668
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "fields": [
+          {
+            "name": "tbl",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-held-390",
+      "name": "in-held",
+      "flow": "in",
+      "screen": "in-held",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 668,
+          "scrollHeight": 668
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "fields": [
+          {
+            "name": "tbl",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-sepa-390",
+      "name": "out-sepa",
+      "flow": "out",
+      "screen": "out-config",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 668,
+          "scrollHeight": 668
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "fields": [
+          {
+            "name": "fld g tf-field tf-source",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "fld w tf-field tf-amount",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "fld w tf-field tf-fixed-currency",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "box tf-quote",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-swift-390",
+      "name": "out-swift",
+      "flow": "out",
+      "screen": "out-config",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 668,
+          "scrollHeight": 668
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "fields": [
+          {
+            "name": "fld g tf-field tf-source",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "fld w tf-field tf-amount",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "box tf-quote",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-recipient-390",
+      "name": "out-recipient",
+      "flow": "out",
+      "screen": "out-recipient",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 668,
+          "scrollHeight": 668
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "fields": [
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger tf-recipient-field",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 350,
+            "width": 334,
+            "scrollWidth": 334,
+            "clientWidth": 334
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 350,
+            "width": 334,
+            "scrollWidth": 334,
+            "clientWidth": 334
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 350,
+            "width": 334,
+            "scrollWidth": 334,
+            "clientWidth": 334
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 350,
+            "width": 334,
+            "scrollWidth": 334,
+            "clientWidth": 334
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-review-390",
+      "name": "out-review",
+      "flow": "out",
+      "screen": "out-review",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 668,
+          "scrollHeight": 704
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "fields": [
+          {
+            "name": "box tf-review-box tf-quote",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          },
+          {
+            "name": "box tf-quote tf-review-quote",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-progress-390",
+      "name": "out-progress",
+      "flow": "out",
+      "screen": "out-progress",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 618,
+          "scrollHeight": 618
+        },
+        "footer": {
+          "height": 158,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-success-390",
+      "name": "out-success",
+      "flow": "out",
+      "screen": "out-success",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 672,
+          "scrollHeight": 672
+        },
+        "footer": {
+          "height": 172,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-failed-390",
+      "name": "out-failed",
+      "flow": "out",
+      "screen": "out-failed",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 672,
+          "scrollHeight": 672
+        },
+        "footer": {
+          "height": 172,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-held-390",
+      "name": "out-held",
+      "flow": "out",
+      "screen": "out-held",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 668,
+          "scrollHeight": 668
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-unavailable-390",
+      "name": "out-unavailable",
+      "flow": "out",
+      "screen": "out-unavailable",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 390,
+        "bodyWidth": 390,
+        "phone": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 844,
+          "scrollHeight": 844
+        },
+        "content": {
+          "width": 390,
+          "scrollWidth": 390,
+          "height": 668,
+          "scrollHeight": 668
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 390,
+          "clientWidth": 390
+        },
+        "fields": [
+          {
+            "name": "tbl",
+            "left": 16,
+            "right": 374,
+            "width": 358,
+            "scrollWidth": 358,
+            "clientWidth": 358
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "home-430",
+      "name": "home",
+      "flow": "in",
+      "screen": "home",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "history-430",
+      "name": "history",
+      "flow": "in",
+      "screen": "history",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 864,
+          "scrollHeight": 864
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-card-430",
+      "name": "wallet-card",
+      "flow": "in",
+      "screen": "wallet-card",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 864,
+          "scrollHeight": 864
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-profile-430",
+      "name": "wallet-profile",
+      "flow": "in",
+      "screen": "wallet-profile",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 864,
+          "scrollHeight": 864
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-earn-430",
+      "name": "wallet-earn",
+      "flow": "in",
+      "screen": "wallet-earn",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 864,
+          "scrollHeight": 864
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-notes-430",
+      "name": "wallet-notes",
+      "flow": "in",
+      "screen": "wallet-notes",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 864,
+          "scrollHeight": 864
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "topup-sheet-430",
+      "name": "topup-sheet",
+      "flow": "in",
+      "screen": "home",
+      "rail": null,
+      "modal": "in",
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "withdraw-sheet-430",
+      "name": "withdraw-sheet",
+      "flow": "out",
+      "screen": "home",
+      "rail": null,
+      "modal": "out",
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-sepa-430",
+      "name": "in-sepa",
+      "flow": "in",
+      "screen": "in-details",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "fld w tf-field tf-fixed-currency tf-deposit-currency",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "box tf-requisites",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-swift-430",
+      "name": "in-swift",
+      "flow": "in",
+      "screen": "in-details",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "box tf-requisites",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-pending-430",
+      "name": "in-pending",
+      "flow": "in",
+      "screen": "in-pending",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-success-430",
+      "name": "in-success",
+      "flow": "in",
+      "screen": "in-success",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "tbl",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-held-430",
+      "name": "in-held",
+      "flow": "in",
+      "screen": "in-held",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "tbl",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-sepa-430",
+      "name": "out-sepa",
+      "flow": "out",
+      "screen": "out-config",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "fld g tf-field tf-source",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-amount",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-fixed-currency",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "box tf-quote",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-swift-430",
+      "name": "out-swift",
+      "flow": "out",
+      "screen": "out-config",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "fld g tf-field tf-source",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-amount",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "box tf-quote",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-recipient-430",
+      "name": "out-recipient",
+      "flow": "out",
+      "screen": "out-recipient",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger tf-recipient-field",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 390,
+            "width": 374,
+            "scrollWidth": 374,
+            "clientWidth": 374
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 390,
+            "width": 374,
+            "scrollWidth": 374,
+            "clientWidth": 374
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 390,
+            "width": 374,
+            "scrollWidth": 374,
+            "clientWidth": 374
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 16,
+            "right": 390,
+            "width": 374,
+            "scrollWidth": 374,
+            "clientWidth": 374
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-review-430",
+      "name": "out-review",
+      "flow": "out",
+      "screen": "out-review",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "box tf-review-box tf-quote",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          },
+          {
+            "name": "box tf-quote tf-review-quote",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-progress-430",
+      "name": "out-progress",
+      "flow": "out",
+      "screen": "out-progress",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 724,
+          "scrollHeight": 724
+        },
+        "footer": {
+          "height": 140,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-success-430",
+      "name": "out-success",
+      "flow": "out",
+      "screen": "out-success",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 760,
+          "scrollHeight": 760
+        },
+        "footer": {
+          "height": 172,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-failed-430",
+      "name": "out-failed",
+      "flow": "out",
+      "screen": "out-failed",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 760,
+          "scrollHeight": 760
+        },
+        "footer": {
+          "height": 172,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-held-430",
+      "name": "out-held",
+      "flow": "out",
+      "screen": "out-held",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-unavailable-430",
+      "name": "out-unavailable",
+      "flow": "out",
+      "screen": "out-unavailable",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "rootWidth": 430,
+        "bodyWidth": 430,
+        "phone": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "content": {
+          "width": 430,
+          "scrollWidth": 430,
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 430,
+          "clientWidth": 430
+        },
+        "fields": [
+          {
+            "name": "tbl",
+            "left": 16,
+            "right": 414,
+            "width": 398,
+            "scrollWidth": 398,
+            "clientWidth": 398
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "home-1440",
+      "name": "home",
+      "flow": "in",
+      "screen": "home",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "history-1440",
+      "name": "history",
+      "flow": "in",
+      "screen": "history",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 816,
+          "scrollHeight": 816
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-card-1440",
+      "name": "wallet-card",
+      "flow": "in",
+      "screen": "wallet-card",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 816,
+          "scrollHeight": 816
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-profile-1440",
+      "name": "wallet-profile",
+      "flow": "in",
+      "screen": "wallet-profile",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 816,
+          "scrollHeight": 816
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-earn-1440",
+      "name": "wallet-earn",
+      "flow": "in",
+      "screen": "wallet-earn",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 816,
+          "scrollHeight": 816
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "wallet-notes-1440",
+      "name": "wallet-notes",
+      "flow": "in",
+      "screen": "wallet-notes",
+      "rail": null,
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 816,
+          "scrollHeight": 816
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "box",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "topup-sheet-1440",
+      "name": "topup-sheet",
+      "flow": "in",
+      "screen": "home",
+      "rail": null,
+      "modal": "in",
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "m tf-method-row",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "withdraw-sheet-1440",
+      "name": "withdraw-sheet",
+      "flow": "out",
+      "screen": "home",
+      "rail": null,
+      "modal": "out",
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "footer": {
+          "height": 0,
+          "scrollWidth": 0,
+          "clientWidth": 0
+        },
+        "fields": [
+          {
+            "name": "m tf-method-row",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "m tf-method-row",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-sepa-1440",
+      "name": "in-sepa",
+      "flow": "in",
+      "screen": "in-details",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 708,
+          "scrollHeight": 708
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 420,
+          "clientWidth": 420
+        },
+        "fields": [
+          {
+            "name": "fld w tf-field tf-fixed-currency tf-deposit-currency",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "box tf-requisites",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-swift-1440",
+      "name": "in-swift",
+      "flow": "in",
+      "screen": "in-details",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 708,
+          "scrollHeight": 708
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 420,
+          "clientWidth": 420
+        },
+        "fields": [
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "box tf-requisites",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-pending-1440",
+      "name": "in-pending",
+      "flow": "in",
+      "screen": "in-pending",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 708,
+          "scrollHeight": 708
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 420,
+          "clientWidth": 420
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-success-1440",
+      "name": "in-success",
+      "flow": "in",
+      "screen": "in-success",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 708,
+          "scrollHeight": 708
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 420,
+          "clientWidth": 420
+        },
+        "fields": [
+          {
+            "name": "tbl",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "in-held-1440",
+      "name": "in-held",
+      "flow": "in",
+      "screen": "in-held",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 708,
+          "scrollHeight": 708
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 420,
+          "clientWidth": 420
+        },
+        "fields": [
+          {
+            "name": "tbl",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-sepa-1440",
+      "name": "out-sepa",
+      "flow": "out",
+      "screen": "out-config",
+      "rail": "SEPA",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 708,
+          "scrollHeight": 708
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 420,
+          "clientWidth": 420
+        },
+        "fields": [
+          {
+            "name": "fld g tf-field tf-source",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "fld w tf-field tf-amount",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "fld w tf-field tf-fixed-currency",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "box tf-quote",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-swift-1440",
+      "name": "out-swift",
+      "flow": "out",
+      "screen": "out-config",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 708,
+          "scrollHeight": 708
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 420,
+          "clientWidth": 420
+        },
+        "fields": [
+          {
+            "name": "fld g tf-field tf-source",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "fld w tf-field tf-amount",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "box tf-quote",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-recipient-1440",
+      "name": "out-recipient",
+      "flow": "out",
+      "screen": "out-recipient",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 708,
+          "scrollHeight": 708
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 420,
+          "clientWidth": 420
+        },
+        "fields": [
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "fld w tf-field tf-picker-trigger tf-recipient-field",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 499,
+            "right": 863,
+            "width": 364,
+            "scrollWidth": 364,
+            "clientWidth": 364
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 499,
+            "right": 863,
+            "width": 364,
+            "scrollWidth": 364,
+            "clientWidth": 364
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 499,
+            "right": 863,
+            "width": 364,
+            "scrollWidth": 364,
+            "clientWidth": 364
+          },
+          {
+            "name": "fld w tf-field tf-recipient-field",
+            "left": 499,
+            "right": 863,
+            "width": 364,
+            "scrollWidth": 364,
+            "clientWidth": 364
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-review-1440",
+      "name": "out-review",
+      "flow": "out",
+      "screen": "out-review",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 708,
+          "scrollHeight": 708
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 420,
+          "clientWidth": 420
+        },
+        "fields": [
+          {
+            "name": "box tf-review-box tf-quote",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          },
+          {
+            "name": "box tf-quote tf-review-quote",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-progress-1440",
+      "name": "out-progress",
+      "flow": "out",
+      "screen": "out-progress",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 676,
+          "scrollHeight": 676
+        },
+        "footer": {
+          "height": 140,
+          "scrollWidth": 420,
+          "clientWidth": 420
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-success-1440",
+      "name": "out-success",
+      "flow": "out",
+      "screen": "out-success",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 750,
+          "scrollHeight": 750
+        },
+        "footer": {
+          "height": 172,
+          "scrollWidth": 420,
+          "clientWidth": 420
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-failed-1440",
+      "name": "out-failed",
+      "flow": "out",
+      "screen": "out-failed",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 750,
+          "scrollHeight": 750
+        },
+        "footer": {
+          "height": 172,
+          "scrollWidth": 420,
+          "clientWidth": 420
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-held-1440",
+      "name": "out-held",
+      "flow": "out",
+      "screen": "out-held",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 708,
+          "scrollHeight": 708
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 420,
+          "clientWidth": 420
+        },
+        "fields": [],
+        "badElements": []
+      },
+      "errors": []
+    },
+    {
+      "label": "out-unavailable-1440",
+      "name": "out-unavailable",
+      "flow": "out",
+      "screen": "out-unavailable",
+      "rail": "SWIFT",
+      "modal": null,
+      "capture": false,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1440,
+        "bodyWidth": 1440,
+        "phone": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "content": {
+          "width": 420,
+          "scrollWidth": 420,
+          "height": 708,
+          "scrollHeight": 708
+        },
+        "footer": {
+          "height": 108,
+          "scrollWidth": 420,
+          "clientWidth": 420
+        },
+        "fields": [
+          {
+            "name": "tbl",
+            "left": 499,
+            "right": 887,
+            "width": 388,
+            "scrollWidth": 388,
+            "clientWidth": 388
+          }
+        ],
+        "badElements": []
+      },
+      "errors": []
+    }
+  ],
+  "issues": [],
+  "pageCases": [
+    {
+      "label": "full-home-375",
+      "metrics": {
+        "viewport": {
+          "width": 375,
+          "height": 667
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 375,
+        "documentHeight": 667,
+        "top": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "phone": {
+          "left": 0,
+          "right": 375,
+          "top": 0,
+          "bottom": 667,
+          "width": 375,
+          "height": 667
+        },
+        "phoneOffsetWidth": 375,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 667,
+          "scrollHeight": 858
+        },
+        "sidebarDisplay": "none",
+        "mobileNavDisplay": "grid",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 16,
+          "right": 359,
+          "top": 591,
+          "bottom": 655,
+          "width": 343,
+          "height": 64
+        },
+        "isIssuedCardVisible": true,
+        "visaBrandVisible": true,
+        "addCardButtonVisible": true,
+        "scrollYAfter": 0,
+        "innerScrollTop": 100
+      },
+      "violations": []
+    },
+    {
+      "label": "full-topup-sheet-375",
+      "metrics": {
+        "viewport": {
+          "width": 375,
+          "height": 667
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 375,
+        "documentHeight": 667,
+        "top": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "phone": {
+          "left": 0,
+          "right": 375,
+          "top": 0,
+          "bottom": 667,
+          "width": 375,
+          "height": 667
+        },
+        "phoneOffsetWidth": 375,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 667,
+          "scrollHeight": 858
+        },
+        "sidebarDisplay": "none",
+        "mobileNavDisplay": "grid",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 16,
+          "right": 359,
+          "top": 591,
+          "bottom": 655,
+          "width": 343,
+          "height": 64
+        },
+        "isIssuedCardVisible": true,
+        "visaBrandVisible": true,
+        "addCardButtonVisible": true,
+        "scrollYAfter": 0,
+        "innerScrollTop": 100
+      },
+      "violations": []
+    },
+    {
+      "label": "full-in-sepa-375",
+      "metrics": {
+        "viewport": {
+          "width": 375,
+          "height": 667
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 375,
+        "documentHeight": 667,
+        "top": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "phone": {
+          "left": 0,
+          "right": 375,
+          "top": 0,
+          "bottom": 667,
+          "width": 375,
+          "height": 667
+        },
+        "phoneOffsetWidth": 375,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 491,
+          "scrollHeight": 491
+        },
+        "sidebarDisplay": "none",
+        "mobileNavDisplay": "none",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "isIssuedCardVisible": false,
+        "visaBrandVisible": false,
+        "addCardButtonVisible": false,
+        "scrollYAfter": 0,
+        "innerScrollTop": null
+      },
+      "violations": []
+    },
+    {
+      "label": "full-home-390",
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 390,
+        "documentHeight": 844,
+        "top": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "phone": {
+          "left": 0,
+          "right": 390,
+          "top": 0,
+          "bottom": 844,
+          "width": 390,
+          "height": 844
+        },
+        "phoneOffsetWidth": 390,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 844,
+          "scrollHeight": 867
+        },
+        "sidebarDisplay": "none",
+        "mobileNavDisplay": "grid",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 16,
+          "right": 374,
+          "top": 768,
+          "bottom": 832,
+          "width": 358,
+          "height": 64
+        },
+        "isIssuedCardVisible": true,
+        "visaBrandVisible": true,
+        "addCardButtonVisible": true,
+        "scrollYAfter": 0,
+        "innerScrollTop": 23
+      },
+      "violations": []
+    },
+    {
+      "label": "full-topup-sheet-390",
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 390,
+        "documentHeight": 844,
+        "top": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "phone": {
+          "left": 0,
+          "right": 390,
+          "top": 0,
+          "bottom": 844,
+          "width": 390,
+          "height": 844
+        },
+        "phoneOffsetWidth": 390,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 844,
+          "scrollHeight": 867
+        },
+        "sidebarDisplay": "none",
+        "mobileNavDisplay": "grid",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 16,
+          "right": 374,
+          "top": 768,
+          "bottom": 832,
+          "width": 358,
+          "height": 64
+        },
+        "isIssuedCardVisible": true,
+        "visaBrandVisible": true,
+        "addCardButtonVisible": true,
+        "scrollYAfter": 0,
+        "innerScrollTop": 23
+      },
+      "violations": []
+    },
+    {
+      "label": "full-in-sepa-390",
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 390,
+        "documentHeight": 844,
+        "top": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "phone": {
+          "left": 0,
+          "right": 390,
+          "top": 0,
+          "bottom": 844,
+          "width": 390,
+          "height": 844
+        },
+        "phoneOffsetWidth": 390,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 668,
+          "scrollHeight": 668
+        },
+        "sidebarDisplay": "none",
+        "mobileNavDisplay": "none",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "isIssuedCardVisible": false,
+        "visaBrandVisible": false,
+        "addCardButtonVisible": false,
+        "scrollYAfter": 0,
+        "innerScrollTop": null
+      },
+      "violations": []
+    },
+    {
+      "label": "full-home-430",
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 430,
+        "documentHeight": 932,
+        "top": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "phone": {
+          "left": 0,
+          "right": 430,
+          "top": 0,
+          "bottom": 932,
+          "width": 430,
+          "height": 932
+        },
+        "phoneOffsetWidth": 430,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "sidebarDisplay": "none",
+        "mobileNavDisplay": "grid",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 16,
+          "right": 414,
+          "top": 856,
+          "bottom": 920,
+          "width": 398,
+          "height": 64
+        },
+        "isIssuedCardVisible": true,
+        "visaBrandVisible": true,
+        "addCardButtonVisible": true,
+        "scrollYAfter": 0,
+        "innerScrollTop": null
+      },
+      "violations": []
+    },
+    {
+      "label": "full-topup-sheet-430",
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 430,
+        "documentHeight": 932,
+        "top": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "phone": {
+          "left": 0,
+          "right": 430,
+          "top": 0,
+          "bottom": 932,
+          "width": 430,
+          "height": 932
+        },
+        "phoneOffsetWidth": 430,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 932,
+          "scrollHeight": 932
+        },
+        "sidebarDisplay": "none",
+        "mobileNavDisplay": "grid",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 16,
+          "right": 414,
+          "top": 856,
+          "bottom": 920,
+          "width": 398,
+          "height": 64
+        },
+        "isIssuedCardVisible": true,
+        "visaBrandVisible": true,
+        "addCardButtonVisible": true,
+        "scrollYAfter": 0,
+        "innerScrollTop": null
+      },
+      "violations": []
+    },
+    {
+      "label": "full-in-sepa-430",
+      "metrics": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 430,
+        "documentHeight": 932,
+        "top": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "phone": {
+          "left": 0,
+          "right": 430,
+          "top": 0,
+          "bottom": 932,
+          "width": 430,
+          "height": 932
+        },
+        "phoneOffsetWidth": 430,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 756,
+          "scrollHeight": 756
+        },
+        "sidebarDisplay": "none",
+        "mobileNavDisplay": "none",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "isIssuedCardVisible": false,
+        "visaBrandVisible": false,
+        "addCardButtonVisible": false,
+        "scrollYAfter": 0,
+        "innerScrollTop": null
+      },
+      "violations": []
+    },
+    {
+      "label": "full-home-768",
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 800
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 768,
+        "documentHeight": 1074,
+        "top": {
+          "left": 0,
+          "right": 768,
+          "top": 0,
+          "bottom": 62,
+          "width": 768,
+          "height": 62
+        },
+        "phone": {
+          "left": 274,
+          "right": 704,
+          "top": 106,
+          "bottom": 1038,
+          "width": 430,
+          "height": 932
+        },
+        "phoneOffsetWidth": 430,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "sidebarDisplay": "block",
+        "mobileNavDisplay": "grid",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 295,
+          "right": 683,
+          "top": 957,
+          "bottom": 1021,
+          "width": 388,
+          "height": 64
+        },
+        "isIssuedCardVisible": true,
+        "visaBrandVisible": true,
+        "addCardButtonVisible": true,
+        "scrollYAfter": 274,
+        "innerScrollTop": null
+      },
+      "violations": []
+    },
+    {
+      "label": "full-topup-sheet-768",
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 800
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 768,
+        "documentHeight": 1074,
+        "top": {
+          "left": 0,
+          "right": 768,
+          "top": 0,
+          "bottom": 62,
+          "width": 768,
+          "height": 62
+        },
+        "phone": {
+          "left": 274,
+          "right": 704,
+          "top": 106,
+          "bottom": 1038,
+          "width": 430,
+          "height": 932
+        },
+        "phoneOffsetWidth": 430,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "sidebarDisplay": "block",
+        "mobileNavDisplay": "grid",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 295,
+          "right": 683,
+          "top": 957,
+          "bottom": 1021,
+          "width": 388,
+          "height": 64
+        },
+        "isIssuedCardVisible": true,
+        "visaBrandVisible": true,
+        "addCardButtonVisible": true,
+        "scrollYAfter": 274,
+        "innerScrollTop": null
+      },
+      "violations": []
+    },
+    {
+      "label": "full-in-sepa-768",
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 800
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 768,
+        "documentHeight": 1074,
+        "top": {
+          "left": 0,
+          "right": 768,
+          "top": 0,
+          "bottom": 62,
+          "width": 768,
+          "height": 62
+        },
+        "phone": {
+          "left": 274,
+          "right": 704,
+          "top": 106,
+          "bottom": 1038,
+          "width": 430,
+          "height": 932
+        },
+        "phoneOffsetWidth": 430,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 708,
+          "scrollHeight": 708
+        },
+        "sidebarDisplay": "block",
+        "mobileNavDisplay": "none",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "isIssuedCardVisible": false,
+        "visaBrandVisible": false,
+        "addCardButtonVisible": false,
+        "scrollYAfter": 274,
+        "innerScrollTop": null
+      },
+      "violations": []
+    },
+    {
+      "label": "full-home-1280",
+      "metrics": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 1280,
+        "documentHeight": 1074,
+        "top": {
+          "left": 0,
+          "right": 1280,
+          "top": 0,
+          "bottom": 62,
+          "width": 1280,
+          "height": 62
+        },
+        "phone": {
+          "left": 398,
+          "right": 828,
+          "top": 106,
+          "bottom": 1038,
+          "width": 430,
+          "height": 932
+        },
+        "phoneOffsetWidth": 430,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "sidebarDisplay": "block",
+        "mobileNavDisplay": "grid",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 419,
+          "right": 807,
+          "top": 957,
+          "bottom": 1021,
+          "width": 388,
+          "height": 64
+        },
+        "isIssuedCardVisible": true,
+        "visaBrandVisible": true,
+        "addCardButtonVisible": true,
+        "scrollYAfter": 274,
+        "innerScrollTop": null
+      },
+      "violations": []
+    },
+    {
+      "label": "full-topup-sheet-1280",
+      "metrics": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 1280,
+        "documentHeight": 1074,
+        "top": {
+          "left": 0,
+          "right": 1280,
+          "top": 0,
+          "bottom": 62,
+          "width": 1280,
+          "height": 62
+        },
+        "phone": {
+          "left": 398,
+          "right": 828,
+          "top": 106,
+          "bottom": 1038,
+          "width": 430,
+          "height": 932
+        },
+        "phoneOffsetWidth": 430,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "sidebarDisplay": "block",
+        "mobileNavDisplay": "grid",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 419,
+          "right": 807,
+          "top": 957,
+          "bottom": 1021,
+          "width": 388,
+          "height": 64
+        },
+        "isIssuedCardVisible": true,
+        "visaBrandVisible": true,
+        "addCardButtonVisible": true,
+        "scrollYAfter": 274,
+        "innerScrollTop": null
+      },
+      "violations": []
+    },
+    {
+      "label": "full-in-sepa-1280",
+      "metrics": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 1280,
+        "documentHeight": 1074,
+        "top": {
+          "left": 0,
+          "right": 1280,
+          "top": 0,
+          "bottom": 62,
+          "width": 1280,
+          "height": 62
+        },
+        "phone": {
+          "left": 398,
+          "right": 828,
+          "top": 106,
+          "bottom": 1038,
+          "width": 430,
+          "height": 932
+        },
+        "phoneOffsetWidth": 430,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 708,
+          "scrollHeight": 708
+        },
+        "sidebarDisplay": "block",
+        "mobileNavDisplay": "none",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "isIssuedCardVisible": false,
+        "visaBrandVisible": false,
+        "addCardButtonVisible": false,
+        "scrollYAfter": 274,
+        "innerScrollTop": null
+      },
+      "violations": []
+    },
+    {
+      "label": "full-home-1440",
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 1440,
+        "documentHeight": 1074,
+        "top": {
+          "left": 0,
+          "right": 1440,
+          "top": 0,
+          "bottom": 62,
+          "width": 1440,
+          "height": 62
+        },
+        "phone": {
+          "left": 478,
+          "right": 908,
+          "top": 106,
+          "bottom": 1038,
+          "width": 430,
+          "height": 932
+        },
+        "phoneOffsetWidth": 430,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "sidebarDisplay": "block",
+        "mobileNavDisplay": "grid",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 499,
+          "right": 887,
+          "top": 957,
+          "bottom": 1021,
+          "width": 388,
+          "height": 64
+        },
+        "isIssuedCardVisible": true,
+        "visaBrandVisible": true,
+        "addCardButtonVisible": true,
+        "scrollYAfter": 174,
+        "innerScrollTop": null
+      },
+      "violations": []
+    },
+    {
+      "label": "full-topup-sheet-1440",
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 1440,
+        "documentHeight": 1074,
+        "top": {
+          "left": 0,
+          "right": 1440,
+          "top": 0,
+          "bottom": 62,
+          "width": 1440,
+          "height": 62
+        },
+        "phone": {
+          "left": 478,
+          "right": 908,
+          "top": 106,
+          "bottom": 1038,
+          "width": 430,
+          "height": 932
+        },
+        "phoneOffsetWidth": 430,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 922,
+          "scrollHeight": 922
+        },
+        "sidebarDisplay": "block",
+        "mobileNavDisplay": "grid",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 499,
+          "right": 887,
+          "top": 957,
+          "bottom": 1021,
+          "width": 388,
+          "height": 64
+        },
+        "isIssuedCardVisible": true,
+        "visaBrandVisible": true,
+        "addCardButtonVisible": true,
+        "scrollYAfter": 174,
+        "innerScrollTop": null
+      },
+      "violations": []
+    },
+    {
+      "label": "full-in-sepa-1440",
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "htmlPosition": "static",
+        "bodyPosition": "static",
+        "htmlOverflowY": "auto",
+        "bodyOverflowY": "visible",
+        "documentWidth": 1440,
+        "documentHeight": 1074,
+        "top": {
+          "left": 0,
+          "right": 1440,
+          "top": 0,
+          "bottom": 62,
+          "width": 1440,
+          "height": 62
+        },
+        "phone": {
+          "left": 478,
+          "right": 908,
+          "top": 106,
+          "bottom": 1038,
+          "width": 430,
+          "height": 932
+        },
+        "phoneOffsetWidth": 430,
+        "phoneTransform": "none",
+        "bodyBeforeContent": "none",
+        "content": {
+          "height": 708,
+          "scrollHeight": 708
+        },
+        "sidebarDisplay": "block",
+        "mobileNavDisplay": "none",
+        "nativeStatusCount": 0,
+        "navBounding": {
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "isIssuedCardVisible": false,
+        "visaBrandVisible": false,
+        "addCardButtonVisible": false,
+        "scrollYAfter": 174,
+        "innerScrollTop": null
+      },
+      "violations": []
+    }
+  ]
+}

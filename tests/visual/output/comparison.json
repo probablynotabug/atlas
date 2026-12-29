@@ -1,0 +1,35 @@
+{
+  "home": {
+    "original": [
+      1290,
+      2796
+    ],
+    "current": [
+      1290,
+      2796
+    ],
+    "mean_absolute_error_0_255": 40.44
+  },
+  "topup-sheet": {
+    "original": [
+      1290,
+      2796
+    ],
+    "current": [
+      1290,
+      2796
+    ],
+    "mean_absolute_error_0_255": 65.64
+  },
+  "withdraw-sheet": {
+    "original": [
+      1290,
+      2796
+    ],
+    "current": [
+      1290,
+      2796
+    ],
+    "mean_absolute_error_0_255": 57.78
+  }
+}
