@@ -788,7 +788,7 @@ def run():
                     )).to_have_count(1)
                     page.wait_for_function("""() => {
                         const hrefs=[...document.styleSheets].map(s => s.href||'');
-                        return hrefs.some(h => h.includes('/design-system/transfi-remittance/bank-prototype-base.css'))
+                        return hrefs.some(h => h.includes('/transfi-remittance/bank-prototype-base.css'))
                             && typeof uxRenderPicker==='function'
                             && typeof uxRenderMethods==='function';
                     }""", timeout=20000)
