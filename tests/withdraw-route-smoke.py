@@ -29,10 +29,9 @@ def ready():
 
 
 def verify_shared_bank_components():
-    """Fail CI if a shared UI component is copied back into either host."""
-    experiment = (ROOT / "transfi-remittance" / "legacy.html").read_text(encoding="utf-8")
-    canonical_root = ROOT / "design-system" / "transfi-remittance"
-    canonical = (canonical_root / "legacy.html").read_text(encoding="utf-8")
+    """Protect the one canonical bank/crypto UI after folding both source branches into Atlas."""
+    canonical_root = ROOT / "transfi-remittance"
+    experiment = (canonical_root / "legacy.html").read_text(encoding="utf-8")
     shared_components = (canonical_root / "bank-ui-components.js").read_text(encoding="utf-8")
     shared_css = (canonical_root / "bank-prototype-base.css").read_text(encoding="utf-8")
     assert len(shared_components) > 10000 and len(shared_css) > 40000
@@ -43,44 +42,34 @@ def verify_shared_bank_components():
                  "uxUpdateFlowCTA", "uxFormError", "uxRender",
                  "notify", "segment", "qSummary", "purposeName"):
         assert f"function {name}(" in shared_components, name
-        assert f"function {name}(" not in experiment, f"Duplicated experiment UI function: {name}"
-        assert f"function {name}(" not in canonical, f"Duplicated canonical UI function: {name}"
-    assert '<style>' not in experiment and '<style>' not in canonical
-    assert 'src="../../design-system/transfi-remittance/bank-ui-components.js"' in experiment
-    assert 'href="../../design-system/transfi-remittance/bank-prototype-base.css"' in experiment
-    assert 'src="./bank-ui-components.js"' in canonical
-    assert 'href="./bank-prototype-base.css"' in canonical
-    # Shared native preview runtime and QA panel must not fork on this branch.
-    for name in ("preview-interactions.js", "transfi-qa-panel.js"):
-        local = (ROOT / "transfi-remittance" / name).read_text(encoding="utf-8")
-        canonical_file = (canonical_root / name).read_text(encoding="utf-8")
-        assert len(local) < 1500, f"Duplicated runtime/UI returned: {name}"
-        assert len(canonical_file) > 10000, f"Missing canonical source: {name}"
-        assert "../../design-system/transfi-remittance/" + name in local
-    assert "./withdraw-route-experiment.js" in (
-        ROOT / "transfi-remittance" / "preview-interactions.js"
-    ).read_text(encoding="utf-8")
-    # The same structural renderer is used by the bank and crypto flows.
+        assert f"function {name}(" not in experiment, f"Duplicated UI function: {name}"
+    assert '<style>' not in experiment
+    assert 'src="./bank-ui-components.js"' in experiment
+    assert 'href="./bank-prototype-base.css"' in experiment
+    for wrapper, canonical_name in (("preview-interactions.js", "canonical-preview-interactions.js"),
+                                    ("transfi-qa-panel.js", "canonical-transfi-qa-panel.js")):
+        local = (canonical_root / wrapper).read_text(encoding="utf-8")
+        shared = (canonical_root / canonical_name).read_text(encoding="utf-8")
+        assert len(local) < 1500, f"Runtime/UI duplicated: {wrapper}"
+        assert len(shared) > 10000, f"Missing canonical source: {canonical_name}"
+        assert "./" + canonical_name in local, f"Incorrect local link: {wrapper}"
     route_js = (canonical_root / "route-card.js").read_text(encoding="utf-8")
     route_css = (canonical_root / "route-card.css").read_text(encoding="utf-8")
-    crypto = (ROOT / "transfi-remittance" / "withdraw-route-experiment.js").read_text(encoding="utf-8")
-    gallery = "\n".join(p.read_text(encoding="utf-8") for p in (ROOT / "design-system" / "ui-kit").glob("*.html"))
+    crypto = (canonical_root / "withdraw-route-experiment.js").read_text(encoding="utf-8")
+    gallery = "\n".join(p.read_text(encoding="utf-8") for p in (ROOT / "ui-kit").glob("*.html"))
     assert "root.AltvuRouteCard=Object.freeze" in route_js
     assert "--ds-sem-divider" in route_css and "--ds-sem-border" in route_css
     assert "window.AltvuRouteCard.render({" in crypto
-    assert "labelId:\'exp-dest-label\'" in crypto, "Reactive recipient label ID was lost"
+    assert "labelId:'exp-dest-label'" in crypto
     assert "window.AltvuRouteCard.render({" in experiment
-    assert "route-card.js" in (
-        ROOT / "transfi-remittance" / "preview-interactions.js"
-    ).read_text(encoding="utf-8")
-    assert 'src="../../design-system/transfi-remittance/route-card.js"' in experiment
-    assert 'href="../../design-system/transfi-remittance/route-card.css"' in experiment
+    assert "./route-card.js" in (canonical_root / "preview-interactions.js").read_text(encoding="utf-8")
+    assert 'src="./route-card.js"' in experiment
+    assert 'href="./route-card.css"' in experiment
     assert gallery.count('id="experimental-transfer-route"') == 1
     catalog = gallery.split('id="experimental-transfer-route"', 1)[1].split("</article>", 1)[0]
     assert catalog.count('class="v exp-route-preview"') == 4
     for state in ("mode=usdt", "kind=country", "country=GB", "kind=bank"):
-        assert state in catalog, "Missing catalog route variant: " + state
-
+        assert state in catalog, "Missing catalog variant: " + state
 
 
 def assert_no_network_confirmation(page, coin, screenshot=None):
@@ -328,7 +317,7 @@ def run():
                 # experiment mounts its own two-leg composition.
                 page.wait_for_function("""() =>
                     [...document.scripts].some(script =>
-                        script.src.includes('/design-system/transfi-remittance/preview-interactions.js'))
+                        script.src.includes('/transfi-remittance/canonical-preview-interactions.js'))
                 """, timeout=20000)
                 expect(page.locator("#v-exp-route")).to_have_class(
                     re.compile(r"\bon\b"), timeout=30000
@@ -337,11 +326,11 @@ def run():
                 # Design system is NOT copied into the experiment. The real
                 # external CSS and its imported tokens must actually load.
                 expect(page.locator("#exp-canonical-design-system")).to_have_attribute(
-                    "href", re.compile(r"^\.\./\.\./design-system/css/alt-vu-wallet\.css\?v=.+$")
+                    "href", re.compile(r"^\.\./css/alt-vu-wallet\.css\?v=.+$")
                 )
                 page.wait_for_function("""() => {
                     const sheet=[...document.styleSheets].find(s => s.href &&
-                        new URL(s.href).pathname.endsWith('/design-system/css/alt-vu-wallet.css'));
+                        new URL(s.href).pathname.endsWith('/css/alt-vu-wallet.css'));
                     const token=getComputedStyle(document.documentElement)
                         .getPropertyValue('--ds-type-field-value').trim();
                     return Boolean(sheet && token);
@@ -792,10 +781,10 @@ def run():
                     # The displayed bank UI must load the shared canonical
                     # renderers and base CSS, not rely on branch-local copies.
                     expect(page.locator(
-                        'script[src="../../design-system/transfi-remittance/bank-ui-components.js"]'
+                        'script[src="./bank-ui-components.js"]'
                     )).to_have_count(1)
                     expect(page.locator(
-                        'link[href="../../design-system/transfi-remittance/bank-prototype-base.css"]'
+                        'link[href="./bank-prototype-base.css"]'
                     )).to_have_count(1)
                     page.wait_for_function("""() => {
                         const hrefs=[...document.styleSheets].map(s => s.href||'');
@@ -1020,7 +1009,7 @@ def run():
                     wait_until="domcontentloaded",
                 )
                 expect(page.locator(
-                    'script[src="../../design-system/transfi-remittance/bank-selector-flags.js"]'
+                    'script[src="./bank-selector-flags.js"]'
                 )).to_have_count(1)
                 assert page.evaluate(
                     "() => !!window.AltvuSelectorFlags && "

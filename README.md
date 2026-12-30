@@ -43,7 +43,7 @@ python3 tests/bank-qa/smoke.py
 python3 tests/bank-qa/source-flows.py
 python3 tests/withdraw-route-smoke.py
 node tests/bank-parity.mjs
-node tests/design-system/qa.mjs
+python3 tests/method-sheet-parity.py
 ```
 
 Проверять 390/430/1440 px, обе темы, UI Kit, JS-консоль и сетевые запросы. GitHub Pages использует уже настроенную публикацию ветки `main`; приватность и Pages-настройки этим переносом не меняются.

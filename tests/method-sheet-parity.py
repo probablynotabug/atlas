@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Guard experimental method sheets against drift from work/design-system.
+"""Guard merged experimental method sheets against the frozen canonical design-system fixture.
 
-Runs after the experiment workflow stages work/design-system in ./design-system.
+The fixture is extracted verbatim from work/design-system at the migration SHA.
 Includes Playwright screenshots and functional smoke for the real public-preview DOM.
 """
 from __future__ import annotations
@@ -19,7 +19,7 @@ from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
 EXPERIMENT = ROOT / "transfi-remittance" / "index.html"
-CANONICAL = ROOT / "design-system" / "transfi-remittance" / "index.html"
+CANONICAL = ROOT / "tests" / "fixtures" / "method-sheet-canonical.html"
 OUT = ROOT / "artifacts" / "withdraw-route"
 PORT = 8766
 BASE = f"http://127.0.0.1:{PORT}"
@@ -49,7 +49,7 @@ def method_fragment(source, view):
     return source[sheet:note]
 
 def validate_source():
-    assert CANONICAL.is_file(), "Missing staged work/design-system worktree"
+    assert CANONICAL.is_file(), "Missing frozen canonical method-sheet fixture"
     sample = CANONICAL.read_text(encoding="utf-8")
     experiment = EXPERIMENT.read_text(encoding="utf-8")
     assert 'id="exp-canonical-design-system"' in experiment, "Experiment must import shared DS CSS"
@@ -99,7 +99,7 @@ def validate_browser():
                         page.wait_for_function("typeof show === 'function'", timeout=30000)
                         page.wait_for_function("""() => {
                             return [...document.styleSheets].some(sheet =>
-                              sheet.href && sheet.href.includes('/design-system/css/alt-vu-wallet.css'));
+                              sheet.href && sheet.href.includes('/css/alt-vu-wallet.css'));
                         }""", timeout=30000)
                         # Verify the canonical geometry in the real wallet and both
                         # markup variants. Existing event hooks stay on their rows.
