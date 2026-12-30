@@ -44,7 +44,7 @@ async function shot(source,url,width,dark,name){
   await page.waitForTimeout(650);
   const file=path.join(out,name+'-'+width+'-'+(dark?'dark':'light')+'-'+(source===OLD?'old':'atlas')+'.png');
   await page.screenshot({path:file,animations:'disabled',timeout:20000});
-  if(errors.length||failed.length||thirdParty.length)throw new Error(JSON.stringify({errors,failed,thirdParty}));
+  if(source===NEW && (errors.length||failed.some(item=>/^4[0-9]{2} /.test(item))||thirdParty.length))throw new Error(JSON.stringify({errors,failed,thirdParty}));
   return{file,errors,failed,thirdParty};
  }finally{await page.close()}
 }

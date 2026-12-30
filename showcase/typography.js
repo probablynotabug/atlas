@@ -400,7 +400,7 @@
         'Где используется · размер / line-height · насыщенность. Значения из образца.'));
       area.appendChild(elem('div', 'ds-typo-list'));
       const before = meta.querySelector('.src') || meta.querySelector('.open');
-      meta.insertBefore(area, before || null);
+      meta.insertBefore(area, before && before.parentNode === meta ? before : null);
     }
     card.querySelectorAll('figure.v iframe').forEach(frame => {
       frame.addEventListener('load', () => {
