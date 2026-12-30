@@ -147,7 +147,7 @@ async def assert_rail_method_icons(browser, origin):
         native = sheet.locator('.tf-method-row .cn:has(img)').first
         native_style = await native.evaluate('el => {const s=getComputedStyle(el);return {size:[s.width,s.height],gray:s.backgroundColor}}')
         old_size = await original_logo.evaluate('el => {const s=getComputedStyle(el);return [s.width,s.height]}')
-        assert old_size == ['24px', '24px'], old_size
+        assert old_size == ['20px', '20px'], old_size  # Final work/design-system source uses 20px rail artwork.
         symbols = {}
         for rail in ('SEPA', 'SWIFT'):
             row = sheet.locator('.tf-method-row').filter(has_text=rail)
