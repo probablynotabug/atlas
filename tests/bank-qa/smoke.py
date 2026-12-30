@@ -168,7 +168,7 @@ async def assert_rail_method_icons(browser, origin):
                   Math.abs(b.y+b.height/2-g.y-g.height/2))<0.6,artwork:glyph.innerHTML};
             }""")
             assert metrics['plate']==native_style['size'] and metrics['gray']==native_style['gray'], metrics
-            assert metrics['badge']==old_size and metrics['glyph']==['16px','16px'], metrics
+            assert metrics['badge']==old_size and metrics['glyph']==['14px','14px'], metrics
             assert metrics['purple']=='rgb(111, 75, 242)' and metrics['ink']=='rgb(255, 255, 255)', metrics
             assert metrics['centered'], metrics
             symbols[rail] = metrics['artwork']
