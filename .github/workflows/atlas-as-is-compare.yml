@@ -1,0 +1,32 @@
+name: Atlas AS-IS Playwright parity
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'transfi-remittance/**'
+      - 'css/**'
+      - 'tokens/**'
+      - 'ui-kit/**'
+      - 'components/**'
+      - 'tests/atlas-as-is-compare.mjs'
+      - '.github/workflows/atlas-as-is-compare.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install browser test dependencies
+        run: npm install --no-save playwright@1.56.1 pixelmatch@6.0.0 pngjs@7.0.0
+      - name: Compare old and Atlas browser renders
+        run: node tests/atlas-as-is-compare.mjs
+      - name: Save screenshots and parity report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-as-is-parity
+          path: tests/artifacts/atlas-parity
+          if-no-files-found: warn
