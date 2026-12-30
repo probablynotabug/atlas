@@ -8,6 +8,8 @@ on:
       - 'tokens/**'
       - 'ui-kit/**'
       - 'components/**'
+      - 'brand/**'
+      - 'manifest.json'
       - 'tests/atlas-as-is-compare.mjs'
       - '.github/workflows/atlas-as-is-compare.yml'
   workflow_dispatch:

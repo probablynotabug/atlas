@@ -1,0 +1,17 @@
+{
+  "name": "alt.vu",
+  "short_name": "alt.vu",
+  "start_url": "./transfi-remittance/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f8",
+  "theme_color": "#def1e1",
+  "icons": [
+    {
+      "src": "./assets/img-27f3d8cf.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
